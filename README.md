@@ -5,8 +5,12 @@ two armies to bring to an event. The user judges both armies across six criteria
 then a best–worst scaling (BWS) exercise surfaces how they actually weight those
 criteria. The output is a weighted scorecard showing which army wins and why.
 
-This is **Pass 1**: the full flow works end to end with minimal placeholder
-styling. Visual design comes in Pass 2.
+**Pass 1** built the full six-screen flow end to end with the pure BWS/scoring
+logic. **Pass 2** applies the visual design — a Mechanicus-inspired data-slate
+(crimson + brass + parchment on forge-dark; Cinzel / Share Tech Mono / IM Fell
+English) with document-stamp headers, Roman-numeral rites, cog motifs, and
+outputs framed as decrees. The shared design system lives in `src/mech.jsx`;
+flow, logic, and component structure are unchanged from Pass 1 — styling only.
 
 ## Run
 

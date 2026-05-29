@@ -29,18 +29,12 @@ export default function App() {
 
   return (
     <div className="app">
-      <header className="app-header">
-        <span className="logo" aria-hidden="true" />
-        <h1>{config.title}</h1>
-      </header>
-      <main className="app-main">
-        {screen === 0 && <Landing {...common} />}
-        {screen === 1 && <ArmySelection {...common} />}
-        {screen === 2 && <CriteriaConfirmation {...common} />}
-        {screen === 3 && <ArmyAssignment {...common} />}
-        {screen === 4 && <BWSWeighting {...common} />}
-        {screen === 5 && <Output {...common} restart={restart} />}
-      </main>
+      {screen === 0 && <Landing {...common} />}
+      {screen === 1 && <ArmySelection {...common} />}
+      {screen === 2 && <CriteriaConfirmation {...common} />}
+      {screen === 3 && <ArmyAssignment {...common} />}
+      {screen === 4 && <BWSWeighting {...common} />}
+      {screen === 5 && <Output {...common} restart={restart} />}
     </div>
   );
 }

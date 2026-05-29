@@ -11,13 +11,15 @@ export const config = {
     count: 2,
     labels: ['Army A', 'Army B'],
   },
+  // `desc` is presentational only (shown on the criteria + adjudication screens).
+  // Logic keys on `id`, never on label or desc.
   criteria: [
-    { id: 'c1', label: 'Competitive Readiness' },
-    { id: 'c2', label: 'Reps with the List' },
-    { id: 'c3', label: 'Swinginess' },
-    { id: 'c4', label: 'Logistics' },
-    { id: 'c5', label: 'Enjoyment' },
-    { id: 'c6', label: 'Table Presence' },
+    { id: 'c1', label: 'Competitive Readiness', desc: 'How tuned and tournament-ready the list is — built to win games against the field.' },
+    { id: 'c2', label: 'Reps with the List', desc: "How many games you've logged with it. Muscle memory holds up under pressure." },
+    { id: 'c3', label: 'Swinginess', desc: 'How high-variance it plays — feast-or-famine swings versus dependable grind.' },
+    { id: 'c4', label: 'Logistics', desc: 'Transport, assembly, paint status — how much hassle it is to actually field.' },
+    { id: 'c5', label: 'Enjoyment', desc: 'How much fun it is to pilot across a long, draining event.' },
+    { id: 'c6', label: 'Table Presence', desc: 'How the army commands the table — spectacle, intimidation, presence.' },
   ],
   bws: {
     set_size: 4,
